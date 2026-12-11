@@ -1,0 +1,6 @@
+**/bin/
+**/obj/
+*.pdf
+*.db
+*.lic
+packages-cache/
